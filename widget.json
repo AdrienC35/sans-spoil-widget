@@ -1,0 +1,21 @@
+{"harness": "2.0", "platform": "android", 
+  "name": "Sans spoil",
+  "prompt": "Nouveau widget je veux résultats sport match en direct et équipe avec possibilité de non spoil, par exemple si j'ai pas vu le résultat de formule 1 (optionnel) mais déjà football avec match et compo et but notif en s'abonnant au match, pareil widget github",
+  "look": {
+    "level": 3,
+    "style": "Score sous cache",
+    "move": "symbol",
+    "idea": "Le score de mon match, caché si je veux",
+    "hero": "two score tiles with a football between",
+    "archetype": "tiles",
+    "palette": "olive",
+    "type": "default, scores Bold 34 or 28, rows 13"
+  },
+  "hosts": ["site.api.espn.com", "sports.core.api.espn.com"],
+  "connector": null,
+  "input": {"action": "team", "hint": "Ton équipe, ou aucune", "sample": "Rennes"},
+  "updates": [
+    {"kind": "poll", "origin": "asked", "words": "match en direct", "minutes": 5},
+    {"kind": "clock", "origin": "inferred", "every": 1440}
+  ]
+}
