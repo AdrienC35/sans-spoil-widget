@@ -53,7 +53,7 @@ async function tour() {
   setTimeout(tour, +PAS)
 }
 
-const pages = { '/': ['index.html', 'text/html'], '/icone.svg': ['icone.svg', 'image/svg+xml'], '/icone.png': ['icone.png', 'image/png'], '/manifest.webmanifest': ['manifest.webmanifest', 'application/manifest+json'] }
+const pages = { '/foot.apk': ['foot.apk', 'application/vnd.android.package-archive'], '/': ['index.html', 'text/html'], '/icone.svg': ['icone.svg', 'image/svg+xml'], '/icone.png': ['icone.png', 'image/png'], '/manifest.webmanifest': ['manifest.webmanifest', 'application/manifest+json'] }
 http.createServer(async (q, r) => {
   const rendre = (c, x) => { r.writeHead(c, { 'content-type': 'application/json', 'cache-control': 'no-store' }); r.end(JSON.stringify(x)) }, url = q.url.split('?')[0]
   if (/^\/match\/[a-z0-9._]{3,40}\/\d{1,12}(\/cache)?$/.test(url)) { r.writeHead(302, { location: '/#' + url, 'cache-control': 'no-store' }); return r.end() }   // lien du widget : survit à la connexion
@@ -66,6 +66,6 @@ http.createServer(async (q, r) => {
   }
   const p = q.method === 'GET' && pages[url]
   if (!p) return rendre(404, {})
-  r.writeHead(200, { 'content-type': p[1] + '; charset=utf-8', 'cache-control': 'no-cache', 'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://a.espncdn.com; connect-src 'self' https://site.api.espn.com" })
+  r.writeHead(200, { 'content-type': p[1] + (/text|json|svg/.test(p[1]) ? '; charset=utf-8' : ''), 'cache-control': 'no-cache', 'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://a.espncdn.com; connect-src 'self' https://site.api.espn.com" })
   r.end(fs.readFileSync(new URL(p[0], import.meta.url)))
 }).listen(+PORT, HOST, () => { console.log(`match sur ${HOST}:${PORT}`); tour() })

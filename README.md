@@ -62,3 +62,7 @@ HOST=127.0.0.1 PORT=8080 DATA_DIR=/var/lib/match SITE=https://mon-adresse NTFY_U
 ```
 
 À placer derrière une connexion : le serveur ne contrôle pas l'identité. La page lit ESPN depuis le navigateur ; le serveur n'interroge que les matchs suivis, une fois par minute. Essai : `node --test test/*.mjs`.
+
+## L'appli Android
+
+`appli/` : un vrai widget Android, sans Gradle ni dépendance (30 Ko). Trois matchs avec leurs logos, mode sans spoil ; toucher un match l'ouvre dans le navigateur habituel. Mets l'adresse de ton site dans `SITE` (`Widget.java`) et ta clé de signature dans `construire.sh`.
