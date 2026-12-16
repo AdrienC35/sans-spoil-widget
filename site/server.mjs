@@ -25,7 +25,7 @@ const lire = async u => { const r = await fetch(u, { signal: AbortSignal.timeout
 async function prevenir(id, titre, message) {
   if (!NTFY_URL) return
   const cache = e.cache && !e.vus.includes(id), m = e.suivis[id]
-  const corps = cache ? { topic: NTFY_TOPIC, title: 'Match suivi', message: 'Activité sur un match suivi', click: SITE } : { topic: NTFY_TOPIC, title: titre, message, click: `${SITE}/#/match/${m.lg}/${id}` }
+  const corps = cache ? { topic: NTFY_TOPIC, title: 'Match suivi', message: 'Activité sur un match suivi', click: SITE } : { topic: NTFY_TOPIC, title: titre, message, click: `${SITE}/match/${m.lg}/${id}` }
   await fetch(NTFY_URL, { method: 'POST', headers: NTFY_TOKEN ? { authorization: 'Bearer ' + NTFY_TOKEN } : {}, body: JSON.stringify(corps), signal: AbortSignal.timeout(10000) }).catch(x => console.error('ntfy', x.message))
 }
 async function surveiller(id) {
@@ -56,6 +56,7 @@ async function tour() {
 const pages = { '/': ['index.html', 'text/html'], '/icone.svg': ['icone.svg', 'image/svg+xml'], '/icone.png': ['icone.png', 'image/png'], '/manifest.webmanifest': ['manifest.webmanifest', 'application/manifest+json'] }
 http.createServer(async (q, r) => {
   const rendre = (c, x) => { r.writeHead(c, { 'content-type': 'application/json', 'cache-control': 'no-store' }); r.end(JSON.stringify(x)) }, url = q.url.split('?')[0]
+  if (/^\/match\/[a-z0-9._]{3,40}\/\d{1,12}(\/cache)?$/.test(url)) { r.writeHead(302, { location: '/#' + url, 'cache-control': 'no-store' }); return r.end() }   // lien du widget : survit à la connexion
   if (url === '/healthz') return rendre(200, { ok: true })
   if (url === '/api/etat' && q.method === 'GET') return rendre(200, public_())
   if (url === '/api/etat' && q.method === 'POST') {

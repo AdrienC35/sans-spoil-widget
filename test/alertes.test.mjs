@@ -27,7 +27,7 @@ test('une rencontre suivie de bout en bout', async t => {
   await etape({ xi: 11 }, ['Compositions'])
   await etape({ st: 'in', n: 'STATUS_FIRST_HALF' }, ["Coup d'envoi"])
   await etape({ s: { 1: 0, 2: 1 } }, ['But ! Évian'])
-  assert.equal(recus[0].message, 'Rennes 0 – 1 Évian'); assert.equal(recus[0].click, SITE + '/#/match/fra.1/9')
+  assert.equal(recus[0].message, 'Rennes 0 – 1 Évian'); assert.equal(recus[0].click, SITE + '/match/fra.1/9')
   await etape({ s: { 1: 0, 2: 0 } }, ['But annulé, Évian'])
   p.kill(); await lancer(); await etape({}, [])
   await poste({ cache: true })
