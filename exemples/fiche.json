@@ -1,0 +1,2608 @@
+{
+ "header": {
+  "id": "401876369",
+  "competitions": [
+   {
+    "id": "401876369",
+    "uid": "s:600~l:710~e:401876369~c:401876369",
+    "date": "2026-12-13T16:15Z",
+    "neutralSite": false,
+    "conferenceCompetition": false,
+    "boxscoreAvailable": true,
+    "commentaryAvailable": true,
+    "liveAvailable": false,
+    "onWatchESPN": false,
+    "recent": false,
+    "wallclockAvailable": true,
+    "boxscoreSource": "full",
+    "playByPlaySource": "full",
+    "competitors": [
+     {
+      "id": "169",
+      "uid": "s:600~t:169",
+      "order": 0,
+      "homeAway": "home",
+      "winner": true,
+      "advance": true,
+      "team": {
+       "id": "169",
+       "abbreviation": "REN",
+       "displayName": "Stade Rennais",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2019-05-08T16:07Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/169.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2019-05-08T16:07Z"
+        }
+       ]
+      },
+      "score": "4",
+      "linescores": [
+       {
+        "displayValue": "2"
+       },
+       {
+        "displayValue": "2"
+       }
+      ],
+      "possession": false
+     },
+     {
+      "id": "174",
+      "uid": "s:600~t:174",
+      "order": 1,
+      "homeAway": "away",
+      "winner": false,
+      "advance": false,
+      "team": {
+       "id": "174",
+       "abbreviation": "MON",
+       "displayName": "AS Monaco",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2019-05-08T16:07Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/174.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2019-05-08T16:07Z"
+        }
+       ]
+      },
+      "score": "2",
+      "linescores": [
+       {
+        "displayValue": "1"
+       },
+       {
+        "displayValue": "1"
+       }
+      ],
+      "possession": false
+     }
+    ],
+    "notes": [
+     {
+      "type": "event-ingest-note",
+      "date": "2026-12-14T03:14Z",
+      "text": "Stade Rennais advances.",
+      "source": "38"
+     }
+    ],
+    "status": {
+     "type": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     }
+    },
+    "broadcasts": [],
+    "details": [
+     {
+      "clock": {
+       "value": 1466.0,
+       "displayValue": "25'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "169",
+       "uid": "s:600~t:169",
+       "location": "Stade Rennais",
+       "name": "Stade Rennais",
+       "abbreviation": "REN",
+       "displayName": "Stade Rennais"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "332862",
+         "displayName": "Eliezer Mayenda",
+         "shortName": "E. Mayenda",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/332862/eliezer-mayenda",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       },
+       {
+        "athlete": {
+         "id": "372260",
+         "displayName": "Mahamadou Nagida",
+         "shortName": "M. Nagida",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/372260/mahamadou-nagida",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 1700.0,
+       "displayValue": "29'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "174",
+       "uid": "s:600~t:174",
+       "location": "AS Monaco",
+       "name": "AS Monaco",
+       "abbreviation": "MON",
+       "displayName": "AS Monaco"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "282643",
+         "displayName": "Folarin Balogun",
+         "shortName": "F. Balogun",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/282643/folarin-balogun",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       },
+       {
+        "athlete": {
+         "id": "318389",
+         "displayName": "Matthis Abline",
+         "shortName": "M. Abline",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/318389/matthis-abline",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 2700.0,
+       "displayValue": "45'+3'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "169",
+       "uid": "s:600~t:169",
+       "location": "Stade Rennais",
+       "name": "Stade Rennais",
+       "abbreviation": "REN",
+       "displayName": "Stade Rennais"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "323850",
+         "displayName": "Esteban Lepaul",
+         "shortName": "E. Lepaul",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/323850/esteban-lepaul",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       },
+       {
+        "athlete": {
+         "id": "372260",
+         "displayName": "Mahamadou Nagida",
+         "shortName": "M. Nagida",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/372260/mahamadou-nagida",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 139.0,
+       "displayValue": "3"
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 3999.0,
+       "displayValue": "67'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "174",
+       "uid": "s:600~t:174",
+       "location": "AS Monaco",
+       "name": "AS Monaco",
+       "abbreviation": "MON",
+       "displayName": "AS Monaco"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "282643",
+         "displayName": "Folarin Balogun",
+         "shortName": "F. Balogun",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/282643/folarin-balogun",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 4352.0,
+       "displayValue": "73'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "169",
+       "uid": "s:600~t:169",
+       "location": "Stade Rennais",
+       "name": "Stade Rennais",
+       "abbreviation": "REN",
+       "displayName": "Stade Rennais"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "242738",
+         "displayName": "Arnaud Nordin",
+         "shortName": "A. Nordin",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/242738/arnaud-nordin",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       },
+       {
+        "athlete": {
+         "id": "372260",
+         "displayName": "Mahamadou Nagida",
+         "shortName": "M. Nagida",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/372260/mahamadou-nagida",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 4625.0,
+       "displayValue": "78'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "169",
+       "uid": "s:600~t:169",
+       "location": "Stade Rennais",
+       "name": "Stade Rennais",
+       "abbreviation": "REN",
+       "displayName": "Stade Rennais"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "282381",
+         "displayName": "Boulaye Dia",
+         "shortName": "B. Dia",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/282381/boulaye-dia",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       },
+       {
+        "athlete": {
+         "id": "323850",
+         "displayName": "Esteban Lepaul",
+         "shortName": "E. Lepaul",
+         "links": [
+          {
+           "language": "en-US",
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/soccer/player/_/id/323850/esteban-lepaul",
+           "text": "Player Card",
+           "shortText": "Player Card"
+          }
+         ]
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     }
+    ],
+    "groups": {
+     "id": "1",
+     "name": "French Ligue 1 2026-27",
+     "abbreviation": "2026-27"
+    },
+    "isFinal": false,
+    "isThirdPlace": false,
+    "altGameNote": "Ligue 1",
+    "boxscoreMinutes": false,
+    "shotMapAvailable": true
+   }
+  ],
+  "league": {
+   "id": "710",
+   "uid": "s:600~l:710",
+   "name": "French Ligue 1",
+   "abbreviation": "Ligue 1",
+   "shortName": "Ligue 1",
+   "midsizeName": "FRA.1",
+   "slug": "fra.1",
+   "isTournament": false,
+   "links": [
+    {
+     "rel": [
+      "index",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/league/_/name/fra.1",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "index",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:710",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "schedule",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/schedule/_/league/fra.1",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "schedule",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:710&section=scores",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "standings",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/table/_/league/fra.1",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "standings",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:710&section=standings",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "scores",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/scoreboard/_/league/fra.1",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "scores",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:710&section=scores",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "stats",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/stats/_/league/fra.1",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "stats",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:710&section=stats",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "teams",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/teams/_/league/fra.1",
+     "text": "Teams"
+    }
+   ],
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/9.png",
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  }
+ },
+ "rosters": [
+  {
+   "homeAway": "home",
+   "formation": "4-3-3",
+   "team": {
+    "id": "169",
+    "abbreviation": "REN",
+    "displayName": "Stade Rennais"
+   },
+   "roster": [
+    {
+     "starter": true,
+     "jersey": "60",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "1",
+     "athlete": {
+      "id": "414191",
+      "displayName": "Kilian Belazzoug",
+      "shortName": "K. Belazzoug"
+     },
+     "position": {
+      "name": "Goalkeeper",
+      "abbreviation": "G"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "5",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "6",
+     "athlete": {
+      "id": "401410",
+      "displayName": "Gonçalo Oliveira",
+      "shortName": "G. Oliveira"
+     },
+     "position": {
+      "name": "Center Left Defender",
+      "abbreviation": "CD-L"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "24",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "5",
+     "athlete": {
+      "id": "291614",
+      "displayName": "Anthony Rouault",
+      "shortName": "A. Rouault"
+     },
+     "position": {
+      "name": "Center Right Defender",
+      "abbreviation": "CD-R"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "18",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "3",
+     "athlete": {
+      "id": "372260",
+      "displayName": "Mahamadou Nagida",
+      "shortName": "M. Nagida"
+     },
+     "position": {
+      "name": "Left Back",
+      "abbreviation": "LB"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "95",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "2",
+     "athlete": {
+      "id": "190806",
+      "displayName": "Przemyslaw Frankowski",
+      "shortName": "P. Frankowski"
+     },
+     "position": {
+      "name": "Right Back",
+      "abbreviation": "RB"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "21",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "4",
+     "athlete": {
+      "id": "207136",
+      "displayName": "Valentin Rongier",
+      "shortName": "V. Rongier"
+     },
+     "position": {
+      "name": "Center Midfielder",
+      "abbreviation": "CM"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "28",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "8",
+     "athlete": {
+      "id": "173266",
+      "displayName": "Adrien Thomasson",
+      "shortName": "A. Thomasson"
+     },
+     "position": {
+      "name": "Left Midfielder",
+      "abbreviation": "LM"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "17",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "7",
+     "athlete": {
+      "id": "243844",
+      "displayName": "Sebastian Szymanski",
+      "shortName": "S. Szymanski"
+     },
+     "position": {
+      "name": "Right Midfielder",
+      "abbreviation": "RM"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "9",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "9",
+     "athlete": {
+      "id": "323850",
+      "displayName": "Esteban Lepaul",
+      "shortName": "E. Lepaul"
+     },
+     "position": {
+      "name": "Forward",
+      "abbreviation": "F"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "22",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "11",
+     "athlete": {
+      "id": "282381",
+      "displayName": "Boulaye Dia",
+      "shortName": "B. Dia"
+     },
+     "position": {
+      "name": "Left Forward",
+      "abbreviation": "LF"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "12",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "10",
+     "athlete": {
+      "id": "332862",
+      "displayName": "Eliezer Mayenda",
+      "shortName": "E. Mayenda"
+     },
+     "position": {
+      "name": "Right Forward",
+      "abbreviation": "RF"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "10",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "223120",
+      "displayName": "Ludovic Blas",
+      "shortName": "L. Blas"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "90",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "297743",
+      "displayName": "Issa Soumaré",
+      "shortName": "I. Soumaré"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "11",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "257489",
+      "displayName": "Mousa Al-Tamari",
+      "shortName": "M. Al-Tamari"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "6",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "355982",
+      "displayName": "Djaoui Cissé",
+      "shortName": "D. Cissé"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "35",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "415193",
+      "displayName": "Elias Legendre",
+      "shortName": "E. Legendre"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "14",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "250758",
+      "displayName": "Bryan Reynolds",
+      "shortName": "B. Reynolds"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "16",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "217668",
+      "displayName": "Nicolas Lemaitre",
+      "shortName": "N. Lemaitre"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "4",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "307713",
+      "displayName": "Charlie Cresswell",
+      "shortName": "C. Cresswell"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "70",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "242738",
+      "displayName": "Arnaud Nordin",
+      "shortName": "A. Nordin"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    }
+   ]
+  },
+  {
+   "homeAway": "away",
+   "formation": "4-4-2",
+   "team": {
+    "id": "174",
+    "abbreviation": "MON",
+    "displayName": "AS Monaco"
+   },
+   "roster": [
+    {
+     "starter": true,
+     "jersey": "1",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "1",
+     "athlete": {
+      "id": "134169",
+      "displayName": "Lukas Hradecky",
+      "shortName": "L. Hradecky"
+     },
+     "position": {
+      "name": "Goalkeeper",
+      "abbreviation": "G"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "15",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "6",
+     "athlete": {
+      "id": "155532",
+      "displayName": "Eric Dier",
+      "shortName": "E. Dier"
+     },
+     "position": {
+      "name": "Center Left Defender",
+      "abbreviation": "CD-L"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "72",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "5",
+     "athlete": {
+      "id": "362288",
+      "displayName": "Sadibou Sané",
+      "shortName": "S. Sané"
+     },
+     "position": {
+      "name": "Center Right Defender",
+      "abbreviation": "CD-R"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "13",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "3",
+     "athlete": {
+      "id": "350525",
+      "displayName": "Christian Mawissa",
+      "shortName": "C. Mawissa"
+     },
+     "position": {
+      "name": "Left Back",
+      "abbreviation": "LB"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "4",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "2",
+     "athlete": {
+      "id": "240660",
+      "displayName": "Jordan Teze",
+      "shortName": "J. Teze"
+     },
+     "position": {
+      "name": "Right Back",
+      "abbreviation": "RB"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "6",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "8",
+     "athlete": {
+      "id": "222628",
+      "displayName": "Denis Zakaria",
+      "shortName": "D. Zakaria"
+     },
+     "position": {
+      "name": "Center Left Midfielder",
+      "abbreviation": "CM-L"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "8",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "4",
+     "athlete": {
+      "id": "38721",
+      "displayName": "Lamine Camara",
+      "shortName": "L. Camara"
+     },
+     "position": {
+      "name": "Center Right Midfielder",
+      "abbreviation": "CM-R"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "37",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "11",
+     "athlete": {
+      "id": "345645",
+      "displayName": "Edan Diop",
+      "shortName": "E. Diop"
+     },
+     "position": {
+      "name": "Left Midfielder",
+      "abbreviation": "LM"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "18",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "7",
+     "athlete": {
+      "id": "159348",
+      "displayName": "Takumi Minamino",
+      "shortName": "T. Minamino"
+     },
+     "position": {
+      "name": "Right Midfielder",
+      "abbreviation": "RM"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "11",
+     "subbedIn": false,
+     "subbedOut": true,
+     "formationPlace": "9",
+     "athlete": {
+      "id": "318389",
+      "displayName": "Matthis Abline",
+      "shortName": "M. Abline"
+     },
+     "position": {
+      "name": "Center Left Forward",
+      "abbreviation": "CF-L"
+     }
+    },
+    {
+     "starter": true,
+     "jersey": "9",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "10",
+     "athlete": {
+      "id": "282643",
+      "displayName": "Folarin Balogun",
+      "shortName": "F. Balogun"
+     },
+     "position": {
+      "name": "Center Right Forward",
+      "abbreviation": "CF-R"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "14",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "308552",
+      "displayName": "Mika Biereth",
+      "shortName": "M. Biereth"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "31",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "292957",
+      "displayName": "Ansu Fati",
+      "shortName": "A. Fati"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "7",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "397994",
+      "displayName": "Mathys Detourbet",
+      "shortName": "M. Detourbet"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "17",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "356925",
+      "displayName": "Stanis Idumbo",
+      "shortName": "S. Idumbo"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "16",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "258875",
+      "displayName": "Philipp Köhn",
+      "shortName": "P. Köhn"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "52",
+     "subbedIn": false,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "5334547",
+      "displayName": "Melvin Gomes Da Veiga",
+      "shortName": "M. Gomes Da Veiga"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "28",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "208518",
+      "displayName": "Mamadou Coulibaly",
+      "shortName": "M. Coulibaly"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "48",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "5334104",
+      "displayName": "Ilies Belmokhtar",
+      "shortName": "I. Belmokhtar"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    },
+    {
+     "starter": false,
+     "jersey": "20",
+     "subbedIn": true,
+     "subbedOut": false,
+     "formationPlace": "0",
+     "athlete": {
+      "id": "316559",
+      "displayName": "Názinho",
+      "shortName": "Názinho"
+     },
+     "position": {
+      "name": "Substitute",
+      "abbreviation": "SUB"
+     }
+    }
+   ]
+  }
+ ],
+ "keyEvents": [
+  {
+   "id": "56439449",
+   "type": {
+    "id": "80",
+    "text": "Kickoff",
+    "type": "kickoff"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 0.0,
+    "displayValue": ""
+   },
+   "scoringPlay": false,
+   "participants": []
+  },
+  {
+   "id": "56440002",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "text": "Delay in match because of an injury Sadibou Sané (Monaco).",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 564.0,
+    "displayValue": "10'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": []
+  },
+  {
+   "id": "56440003",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 564.0,
+    "displayValue": "10'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": []
+  },
+  {
+   "id": "56440005",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "text": "Delay over. They are ready to continue.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 599.0,
+    "displayValue": "10'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": []
+  },
+  {
+   "id": "56440004",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 599.0,
+    "displayValue": "10'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": []
+  },
+  {
+   "id": "56441312",
+   "type": {
+    "id": "70",
+    "text": "Goal",
+    "type": "goal"
+   },
+   "text": "Goal! Rennes 1, Monaco 0. Eliezer Mayenda (Rennes) right footed shot from the right side of the six yard box to the bottom right corner. Assisted by Aboubakar Nagida with a cross.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 1466.0,
+    "displayValue": "25'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "332862",
+      "displayName": "Eliezer Mayenda"
+     }
+    },
+    {
+     "athlete": {
+      "id": "372260",
+      "displayName": "Mahamadou Nagida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56441528",
+   "type": {
+    "id": "70",
+    "text": "Goal",
+    "type": "goal"
+   },
+   "text": "Goal! Rennes 1, Monaco 1. Folarin Balogun (Monaco) right footed shot from the right side of the box to the bottom left corner. Assisted by Matthis Abline with a through ball following a fast break.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 1700.0,
+    "displayValue": "29'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "282643",
+      "displayName": "Folarin Balogun"
+     }
+    },
+    {
+     "athlete": {
+      "id": "318389",
+      "displayName": "Matthis Abline"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56443301",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "text": "Delay in match because of an injury Takumi Minamino (Monaco).",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2699.0,
+    "displayValue": "45'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": []
+  },
+  {
+   "id": "56443302",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2699.0,
+    "displayValue": "45'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": []
+  },
+  {
+   "id": "56443418",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "text": "Delay over. They are ready to continue.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'+1'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": []
+  },
+  {
+   "id": "56443417",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'+1'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": []
+  },
+  {
+   "id": "56443537",
+   "type": {
+    "id": "70",
+    "text": "Goal",
+    "type": "goal"
+   },
+   "text": "Goal! Rennes 2, Monaco 1. Estéban Lepaul (Rennes) left footed shot from the centre of the box to the bottom right corner. Assisted by Aboubakar Nagida.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'+3'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "323850",
+      "displayName": "Esteban Lepaul"
+     }
+    },
+    {
+     "athlete": {
+      "id": "372260",
+      "displayName": "Mahamadou Nagida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56444525",
+   "type": {
+    "id": "81",
+    "text": "Halftime",
+    "type": "halftime"
+   },
+   "text": "First Half ends, Rennes 2, Monaco 1.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'+5'"
+   },
+   "scoringPlay": false,
+   "participants": []
+  },
+  {
+   "id": "56445334",
+   "type": {
+    "id": "82",
+    "text": "Start 2nd Half",
+    "type": "start-2nd-half"
+   },
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'"
+   },
+   "scoringPlay": false,
+   "participants": []
+  },
+  {
+   "id": "56446015",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Monaco. Stanis Idumbo replaces Lamine Camara.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3316.0,
+    "displayValue": "56'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "356925",
+      "displayName": "Stanis Idumbo"
+     }
+    },
+    {
+     "athlete": {
+      "id": "38721",
+      "displayName": "Lamine Camara"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56446016",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Monaco. Flávio Nazinho replaces Christian Mawissa.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3321.0,
+    "displayValue": "56'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "316559",
+      "displayName": "Názinho"
+     }
+    },
+    {
+     "athlete": {
+      "id": "350525",
+      "displayName": "Christian Mawissa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56446097",
+   "type": {
+    "id": "94",
+    "text": "Yellow Card",
+    "type": "yellow-card"
+   },
+   "text": "Eliezer Mayenda (Rennes) is shown the yellow card for a bad foul.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3459.0,
+    "displayValue": "58'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "332862",
+      "displayName": "Eliezer Mayenda"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56446468",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "text": "Delay in match because of an injury Boulaye Dia (Rennes).",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3742.0,
+    "displayValue": "63'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": []
+  },
+  {
+   "id": "56446516",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3742.0,
+    "displayValue": "63'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": []
+  },
+  {
+   "id": "56446517",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "text": "Delay over. They are ready to continue.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3781.0,
+    "displayValue": "64'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": []
+  },
+  {
+   "id": "56446518",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3781.0,
+    "displayValue": "64'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": []
+  },
+  {
+   "id": "56446669",
+   "type": {
+    "id": "94",
+    "text": "Yellow Card",
+    "type": "yellow-card"
+   },
+   "text": "Adrien Thomasson (Rennes) is shown the yellow card for a bad foul.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3915.0,
+    "displayValue": "66'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "173266",
+      "displayName": "Adrien Thomasson"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56446799",
+   "type": {
+    "id": "114",
+    "text": "Penalty - Saved",
+    "type": "penalty---saved"
+   },
+   "text": "Penalty saved. Folarin Balogun (Monaco) right footed shot saved in the bottom right corner by Kilian Belazzoug (Rennes).",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3996.0,
+    "displayValue": "67'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "282643",
+      "displayName": "Folarin Balogun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56446800",
+   "type": {
+    "id": "70",
+    "text": "Goal",
+    "type": "goal"
+   },
+   "text": "Goal! Rennes 2, Monaco 2. Folarin Balogun (Monaco) right footed shot from the centre of the box to the centre of the goal following a set piece situation.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3999.0,
+    "displayValue": "67'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "282643",
+      "displayName": "Folarin Balogun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56446960",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Rennes. Arnaud Nordin replaces Eliezer Mayenda.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4030.0,
+    "displayValue": "68'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "242738",
+      "displayName": "Arnaud Nordin"
+     }
+    },
+    {
+     "athlete": {
+      "id": "332862",
+      "displayName": "Eliezer Mayenda"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447265",
+   "type": {
+    "id": "70",
+    "text": "Goal",
+    "type": "goal"
+   },
+   "text": "Goal! Rennes 3, Monaco 2. Arnaud Nordin (Rennes) left footed shot from outside the box to the bottom left corner. Assisted by Aboubakar Nagida.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4352.0,
+    "displayValue": "73'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "242738",
+      "displayName": "Arnaud Nordin"
+     }
+    },
+    {
+     "athlete": {
+      "id": "372260",
+      "displayName": "Mahamadou Nagida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447427",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Monaco. Ansu Fati replaces Matthis Abline.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4538.0,
+    "displayValue": "76'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "292957",
+      "displayName": "Ansu Fati"
+     }
+    },
+    {
+     "athlete": {
+      "id": "318389",
+      "displayName": "Matthis Abline"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447559",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Monaco. Mamadou Coulibaly replaces Takumi Minamino.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4547.0,
+    "displayValue": "76'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "208518",
+      "displayName": "Mamadou Coulibaly"
+     }
+    },
+    {
+     "athlete": {
+      "id": "159348",
+      "displayName": "Takumi Minamino"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447558",
+   "type": {
+    "id": "173",
+    "text": "Goal - Volley",
+    "type": "goal---volley"
+   },
+   "text": "Goal! Rennes 4, Monaco 2. Boulaye Dia (Rennes) right footed shot from very close range to the centre of the goal. Assisted by Estéban Lepaul following a corner.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4625.0,
+    "displayValue": "78'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "282381",
+      "displayName": "Boulaye Dia"
+     }
+    },
+    {
+     "athlete": {
+      "id": "323850",
+      "displayName": "Esteban Lepaul"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447729",
+   "type": {
+    "id": "94",
+    "text": "Yellow Card",
+    "type": "yellow-card"
+   },
+   "text": "Sadibou Sané (Monaco) is shown the yellow card for a bad foul.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4779.0,
+    "displayValue": "80'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "362288",
+      "displayName": "Sadibou Sané"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447751",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Rennes. Elías Legendre replaces Boulaye Dia.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4811.0,
+    "displayValue": "81'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "415193",
+      "displayName": "Elias Legendre"
+     }
+    },
+    {
+     "athlete": {
+      "id": "282381",
+      "displayName": "Boulaye Dia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56447903",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Monaco. Ilies Belmokhtar replaces Denis Zakaria.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5005.0,
+    "displayValue": "84'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "5334104",
+      "displayName": "Ilies Belmokhtar"
+     }
+    },
+    {
+     "athlete": {
+      "id": "222628",
+      "displayName": "Denis Zakaria"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56448174",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Rennes. Djaoui Cissé replaces Adrien Thomasson.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5267.0,
+    "displayValue": "88'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "355982",
+      "displayName": "Djaoui Cissé"
+     }
+    },
+    {
+     "athlete": {
+      "id": "173266",
+      "displayName": "Adrien Thomasson"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56448352",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Rennes. Issa Soumaré replaces Estéban Lepaul.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5273.0,
+    "displayValue": "88'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "169",
+    "displayName": "Stade Rennais"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "297743",
+      "displayName": "Issa Soumaré"
+     }
+    },
+    {
+     "athlete": {
+      "id": "323850",
+      "displayName": "Esteban Lepaul"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56448577",
+   "type": {
+    "id": "94",
+    "text": "Yellow Card",
+    "type": "yellow-card"
+   },
+   "text": "Edan Diop (Monaco) is shown the yellow card.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5400.0,
+    "displayValue": "90'+1'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "174",
+    "displayName": "AS Monaco"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "345645",
+      "displayName": "Edan Diop"
+     }
+    }
+   ]
+  },
+  {
+   "id": "56449146",
+   "type": {
+    "id": "83",
+    "text": "End Regular Time",
+    "type": "end-regular-time"
+   },
+   "text": "Second Half ends, Rennes 4, Monaco 2.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5400.0,
+    "displayValue": "90'+7'"
+   },
+   "scoringPlay": false,
+   "participants": []
+  }
+ ],
+ "boxscore": {
+  "teams": [
+   {
+    "team": {
+     "id": "169",
+     "abbreviation": "REN",
+     "displayName": "Stade Rennais"
+    },
+    "homeAway": "home",
+    "statistics": [
+     {
+      "name": "foulsCommitted",
+      "displayValue": "13",
+      "label": "Fouls"
+     },
+     {
+      "name": "yellowCards",
+      "displayValue": "2",
+      "label": "Yellow Cards"
+     },
+     {
+      "name": "redCards",
+      "displayValue": "0",
+      "label": "Red Cards"
+     },
+     {
+      "name": "offsides",
+      "displayValue": "0",
+      "label": "Offsides"
+     },
+     {
+      "name": "wonCorners",
+      "displayValue": "14",
+      "label": "Corner Kicks"
+     },
+     {
+      "name": "saves",
+      "displayValue": "3",
+      "label": "Saves"
+     },
+     {
+      "name": "possessionPct",
+      "displayValue": "56.8",
+      "label": "Possession"
+     },
+     {
+      "name": "totalShots",
+      "displayValue": "30",
+      "label": "SHOTS"
+     },
+     {
+      "name": "shotsOnTarget",
+      "displayValue": "11",
+      "label": "ON GOAL"
+     },
+     {
+      "name": "shotPct",
+      "displayValue": "0.4",
+      "label": "On Target %"
+     },
+     {
+      "name": "penaltyKickGoals",
+      "displayValue": "0",
+      "label": "Penalty Goals"
+     },
+     {
+      "name": "penaltyKickShots",
+      "displayValue": "0",
+      "label": "Penalty Kicks Taken"
+     },
+     {
+      "name": "accuratePasses",
+      "displayValue": "535",
+      "label": "Accurate Passes"
+     },
+     {
+      "name": "totalPasses",
+      "displayValue": "610",
+      "label": "Passes"
+     },
+     {
+      "name": "passPct",
+      "displayValue": "0.9",
+      "label": "Pass Completion %"
+     },
+     {
+      "name": "accurateCrosses",
+      "displayValue": "6",
+      "label": "Accurate Crosses"
+     },
+     {
+      "name": "totalCrosses",
+      "displayValue": "22",
+      "label": "Crosses"
+     },
+     {
+      "name": "crossPct",
+      "displayValue": "0.3",
+      "label": "Cross %"
+     },
+     {
+      "name": "totalLongBalls",
+      "displayValue": "38",
+      "label": "Long Balls"
+     },
+     {
+      "name": "accurateLongBalls",
+      "displayValue": "15",
+      "label": "Accurate Long Balls"
+     },
+     {
+      "name": "longballPct",
+      "displayValue": "0.4",
+      "label": "Long Balls %"
+     },
+     {
+      "name": "blockedShots",
+      "displayValue": "9",
+      "label": "Blocked Shots"
+     },
+     {
+      "name": "effectiveTackles",
+      "displayValue": "5",
+      "label": "Effective Tackles"
+     },
+     {
+      "name": "totalTackles",
+      "displayValue": "14",
+      "label": "Tackles"
+     },
+     {
+      "name": "tacklePct",
+      "displayValue": "0.4",
+      "label": "Tackle %"
+     },
+     {
+      "name": "interceptions",
+      "displayValue": "13",
+      "label": "Interceptions"
+     },
+     {
+      "name": "effectiveClearance",
+      "displayValue": "15",
+      "label": "Effective Clearances"
+     },
+     {
+      "name": "totalClearance",
+      "displayValue": "15",
+      "label": "Clearances"
+     }
+    ]
+   },
+   {
+    "team": {
+     "id": "174",
+     "abbreviation": "MON",
+     "displayName": "AS Monaco"
+    },
+    "homeAway": "away",
+    "statistics": [
+     {
+      "name": "foulsCommitted",
+      "displayValue": "13",
+      "label": "Fouls"
+     },
+     {
+      "name": "yellowCards",
+      "displayValue": "2",
+      "label": "Yellow Cards"
+     },
+     {
+      "name": "redCards",
+      "displayValue": "0",
+      "label": "Red Cards"
+     },
+     {
+      "name": "offsides",
+      "displayValue": "0",
+      "label": "Offsides"
+     },
+     {
+      "name": "wonCorners",
+      "displayValue": "3",
+      "label": "Corner Kicks"
+     },
+     {
+      "name": "saves",
+      "displayValue": "7",
+      "label": "Saves"
+     },
+     {
+      "name": "possessionPct",
+      "displayValue": "43.2",
+      "label": "Possession"
+     },
+     {
+      "name": "totalShots",
+      "displayValue": "8",
+      "label": "SHOTS"
+     },
+     {
+      "name": "shotsOnTarget",
+      "displayValue": "5",
+      "label": "ON GOAL"
+     },
+     {
+      "name": "shotPct",
+      "displayValue": "0.6",
+      "label": "On Target %"
+     },
+     {
+      "name": "penaltyKickGoals",
+      "displayValue": "0",
+      "label": "Penalty Goals"
+     },
+     {
+      "name": "penaltyKickShots",
+      "displayValue": "1",
+      "label": "Penalty Kicks Taken"
+     },
+     {
+      "name": "accuratePasses",
+      "displayValue": "389",
+      "label": "Accurate Passes"
+     },
+     {
+      "name": "totalPasses",
+      "displayValue": "468",
+      "label": "Passes"
+     },
+     {
+      "name": "passPct",
+      "displayValue": "0.8",
+      "label": "Pass Completion %"
+     },
+     {
+      "name": "accurateCrosses",
+      "displayValue": "2",
+      "label": "Accurate Crosses"
+     },
+     {
+      "name": "totalCrosses",
+      "displayValue": "10",
+      "label": "Crosses"
+     },
+     {
+      "name": "crossPct",
+      "displayValue": "0.2",
+      "label": "Cross %"
+     },
+     {
+      "name": "totalLongBalls",
+      "displayValue": "44",
+      "label": "Long Balls"
+     },
+     {
+      "name": "accurateLongBalls",
+      "displayValue": "13",
+      "label": "Accurate Long Balls"
+     },
+     {
+      "name": "longballPct",
+      "displayValue": "0.3",
+      "label": "Long Balls %"
+     },
+     {
+      "name": "blockedShots",
+      "displayValue": "2",
+      "label": "Blocked Shots"
+     },
+     {
+      "name": "effectiveTackles",
+      "displayValue": "12",
+      "label": "Effective Tackles"
+     },
+     {
+      "name": "totalTackles",
+      "displayValue": "20",
+      "label": "Tackles"
+     },
+     {
+      "name": "tacklePct",
+      "displayValue": "0.6",
+      "label": "Tackle %"
+     },
+     {
+      "name": "interceptions",
+      "displayValue": "9",
+      "label": "Interceptions"
+     },
+     {
+      "name": "effectiveClearance",
+      "displayValue": "24",
+      "label": "Effective Clearances"
+     },
+     {
+      "name": "totalClearance",
+      "displayValue": "24",
+      "label": "Clearances"
+     }
+    ]
+   }
+  ]
+ }
+}
