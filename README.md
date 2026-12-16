@@ -52,3 +52,13 @@ Tout est en haut de `widget.js` :
 ## Licence
 
 Code sous licence MIT, voir `LICENSE`. Projet sans lien avec ESPN, les ligues ou les clubs.
+
+## Le site des matchs
+
+`site/` : la liste du jour, la fiche d'un match (score, temps forts, compositions, statistiques), le mode sans spoil et le suivi avec alertes ntfy. Node 22, sans dépendance.
+
+```
+HOST=127.0.0.1 PORT=8080 DATA_DIR=/var/lib/match SITE=https://mon-adresse NTFY_URL=https://ntfy.sh NTFY_TOPIC=mon-sujet node site/server.mjs
+```
+
+À placer derrière une connexion : le serveur ne contrôle pas l'identité. La page lit ESPN depuis le navigateur ; le serveur n'interroge que les matchs suivis, une fois par minute. Essai : `node --test test/*.mjs`.

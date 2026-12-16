@@ -1,0 +1,97 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Matchs</title>
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials"><link rel="icon" href="icone.svg"><meta name="theme-color" content="#2b340b">
+<style>
+:root{--fond:#f4f5ee;--carte:#fff;--encre:#1d230b;--doux:#5d6448;--trait:#dfe2d2;--vif:#4c5a16;--survif:#fff;--direct:#b3261e;--pre:#4f7a2c}
+@media(prefers-color-scheme:dark){:root{--fond:#14170b;--carte:#1f2412;--encre:#f3f5e8;--doux:#b4baa0;--trait:#353c22;--vif:#ddee92;--survif:#2b340b;--direct:#ff8a80;--pre:#33501f}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.35 system-ui,sans-serif}
+main,header{max-width:640px;margin:auto;padding:0 12px}header{position:sticky;top:0;background:var(--fond);z-index:2;padding-top:8px;padding-bottom:8px}
+.l{display:flex;align-items:center;gap:8px}.g{flex:1;min-width:0}
+button{font:inherit;color:inherit;background:var(--carte);border:1px solid var(--trait);border-radius:22px;min-height:44px;min-width:44px;padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--vif);color:var(--survif);border-color:var(--vif)}:focus-visible{outline:3px solid var(--vif);outline-offset:2px}
+h1{font-size:18px;margin:0;text-align:center}h2{font-size:14px;margin:18px 4px 6px;color:var(--doux);font-weight:600}
+.carte{background:var(--carte);border:1px solid var(--trait);border-radius:12px;overflow:hidden}
+.m{display:flex;align-items:center;border-top:1px solid var(--trait)}.m:first-child{border:0}
+.m a{flex:1;min-width:0;display:grid;grid-template-columns:58px 1fr auto;gap:10px;align-items:center;padding:10px 0 10px 12px;color:inherit;text-decoration:none}
+.m button{border:0;background:none;font-size:22px;padding:0;color:var(--doux)}.m button[aria-pressed=true]{background:none;color:var(--vif)}
+.q{font-size:14px;color:var(--doux);text-align:center}.direct{color:var(--direct);font-weight:700}
+.e{display:flex;align-items:center;gap:8px;min-width:0}.e span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.e+.e{margin-top:4px}.gagne{font-weight:700}
+img{width:22px;height:22px;object-fit:contain;flex:none}.s{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}.s div+div{margin-top:4px}
+.une{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;text-align:center;padding:16px 8px;align-items:center}.une img{width:56px;height:56px}.une b{font-size:38px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev{display:grid;grid-template-columns:1fr 52px 1fr;gap:6px;padding:7px 10px;border-top:1px solid var(--trait);font-size:14px}.ev:first-child{border:0}.ev i{font-style:normal;text-align:center;color:var(--doux)}.ev :first-child{text-align:right}
+.pre{background:var(--pre);color:#fff;padding:10px 4px;display:grid;gap:12px}.rang{display:flex;justify-content:space-around}.j{width:19%;text-align:center;font-size:12px;line-height:1.2;overflow-wrap:anywhere}.j b{display:block;width:28px;height:28px;line-height:28px;margin:0 auto 2px;border-radius:50%;background:#fff;color:#1d230b;font-size:13px}.ext .j b{background:#1d230b;color:#fff}.milieu{border-top:2px solid #ffffff88}
+.vide{padding:36px 16px;text-align:center;color:var(--doux)}.deux{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;font-size:14px}
+</style>
+<header id="tete"></header><main id="corps" aria-live="off"></main>
+<script>
+const LIGUES=[['fra.1','Ligue 1'],['uefa.champions','Ligue des champions'],['fra.2','Ligue 2'],['uefa.europa','Ligue Europa'],['uefa.europa.conf','Ligue Conférence'],['fra.coupe_de_france','Coupe de France'],['eng.1','Premier League'],['esp.1','Liga'],['ita.1','Serie A'],['ger.1','Bundesliga'],['fifa.world','Coupe du monde']]
+const API='https://site.api.espn.com/apis/site/v2/sports/soccer/',H=3600e3,$=id=>document.getElementById(id)
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),f=(d,o)=>new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',...o}).format(d)
+const cle=t=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(t).replaceAll('-','')
+let etat={cache:false,vus:[],suivis:{}},jour=new Date(),filtre='tous',matchs=new Map(),detail=null,panne='',lu=0,tour=0
+const charge=new Map()
+const lire=async u=>{const r=await fetch(u,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error(r.status);return r.json()}
+const cacher=m=>etat.cache&&m.st!=='pre'&&!etat.vus.includes(m.id)
+const equipe=c=>({id:c.team.id,n:c.team.shortDisplayName??c.team.displayName,l:c.team.logo??c.team.logos?.[0]?.href,s:+c.score||0})
+function match(lg,e,c){const s=c.status??e.status,d=c.competitors.find(x=>x.homeAway==='home'),x=c.competitors.find(y=>y.homeAway==='away'),t=s?.type??{}
+ return d&&x&&{id:String(e.id),lg,t:Date.parse(c.date??e.date),st:t.state??'pre',q:/HALFTIME/.test(t.name)?'Mi-temps':/POSTPONED/.test(t.name)?'Reporté':/CANCELED|ABANDONED/.test(t.name)?'Annulé':t.state==='in'?s.displayClock:t.state==='post'?'Fini':'',h:equipe(d),a:equipe(x)}}
+async function chargerListe(force){
+ const n=++tour,veut=filtre==='suivis'?[...new Set(Object.values(etat.suivis).map(m=>m.lg+'|'+cle(m.t)))]:LIGUES.map(l=>l[0]+'|'+cle(jour))
+ const rates=await Promise.all(veut.map(async k=>{const[lg,d]=k.split('|'),c=charge.get(k)
+  if(!force&&c&&Date.now()-c.t<(c.vif?25e3:10*60e3))return 0
+  try{const l=((await lire(API+lg+'/scoreboard?dates='+d)).events??[]).map(e=>match(lg,e,e.competitions[0])).filter(Boolean)
+   l.forEach(m=>matchs.set(m.id,m));charge.set(k,{t:Date.now(),ids:l.map(m=>m.id),vif:l.some(m=>m.st==='in'||m.st==='pre'&&m.t-Date.now()<10*60e3)});return 0}catch{return 1}}))
+ if(n!==tour)return
+ const r=rates.reduce((a,b)=>a+b,0);panne=r?(r===veut.length?'ESPN ne répond pas.':'Certaines compétitions ne répondent pas.'):'';if(r<veut.length||!r)lu=Date.now();dessiner(veut)}
+const vignette=e=>e.l?.startsWith('https://a.espncdn.com/')?`<img src="${esc(e.l)}" alt="" loading="lazy">`:''
+const etoile=m=>`<button data-suivre="${m.id}" aria-pressed="${!!etat.suivis[m.id]}" aria-label="Suivre ${esc(m.h.n)} – ${esc(m.a.n)}">${etat.suivis[m.id]?'★':'☆'}</button>`
+function ligne(m){const c=cacher(m),q=c?'Caché':m.q&&m.st==='pre'?m.q:m.st==='pre'?f(m.t,{hour:'2-digit',minute:'2-digit'}):m.q,s=e=>c||m.st==='pre'?'':e.s,g=(x,y)=>!c&&m.st==='post'&&x.s>y.s?' gagne':''
+ return `<div class="m"><a href="#/match/${m.lg}/${m.id}"><span class="q${!c&&m.st==='in'?' direct':''}">${esc(q)}</span><span class="g"><span class="e${g(m.h,m.a)}">${vignette(m.h)}<span>${esc(m.h.n)}</span></span><span class="e${g(m.a,m.h)}">${vignette(m.a)}<span>${esc(m.a.n)}</span></span></span><span class="s"><div>${s(m.h)}</div><div>${s(m.a)}</div></span></a>${etoile(m)}</div>`}
+const oeil=()=>`<button data-cache aria-pressed="${etat.cache}">Sans spoil</button>`
+const poser=(id,h)=>{const n=$(id);if(n.dataset.h!==h){const a=document.activeElement,k=n.contains(a)&&[...n.querySelectorAll('button,a')].indexOf(a);n.innerHTML=n.dataset.h=h;if(k!==false&&k>=0)n.querySelectorAll('button,a')[k]?.focus({preventScroll:true})}}
+const age=()=>panne?`<p class="vide">${panne}${lu?' Données de '+f(lu,{hour:'2-digit',minute:'2-digit'})+'.':''} <button data-recharger>Réessayer</button></p>`:''
+function dessiner(veut){
+ const auj=cle(jour)===cle(new Date()),nom=auj?"Aujourd'hui":f(jour,{weekday:'short',day:'numeric',month:'short'}),b=(k,n)=>`<button data-filtre="${k}" aria-pressed="${filtre===k}">${n}</button>`
+ poser('tete',`<div class="l"><button data-jour="-1" aria-label="Jour précédent">‹</button><h1 class="g">${filtre==='suivis'?'Mes matchs':nom}</h1><button data-jour="1" aria-label="Jour suivant">›</button>${oeil()}</div><div class="l" style="margin-top:8px">${b('tous','Tous')}${b('direct','En direct')}${b('suivis','Suivis')}</div>`)
+ const vus=new Set(veut.flatMap(k=>charge.get(k)?.ids??[])),n=Date.now()
+ const l=[...vus].map(id=>matchs.get(id)).filter(m=>filtre==='suivis'?etat.suivis[m.id]:filtre==='direct'?cacher(m)?n-m.t<2.2*H:m.st==='in':true).sort((x,y)=>x.t-y.t||x.id-y.id)
+ const h=LIGUES.map(([lg,nl])=>{const x=l.filter(m=>m.lg===lg);return x.length?`<h2>${nl}</h2><div class="carte">${x.map(ligne).join('')}</div>`:''}).join('')
+ poser('corps',age()+(h||(panne?'':`<p class="vide">${filtre==='direct'?'Aucun match en direct.':filtre==='suivis'?'Aucun match suivi. Touche ☆ à côté d’un match.':'Aucun match ce jour.'}</p>`)))}
+// FICHE
+async function chargerFiche(lg,id){const n=++tour
+ try{const d=await lire(API+lg+'/summary?event='+id);if(n!==tour)return;const m=match(lg,d.header,d.header.competitions[0]);detail={m,d};matchs.set(id,{...m,h:{...m.h,n:matchs.get(id)?.h.n??m.h.n},a:{...m.a,n:matchs.get(id)?.a.n??m.a.n}});panne='';lu=Date.now()}
+ catch{if(n!==tour)return;panne='ESPN ne répond pas.'}
+ fiche()}
+const prof=p=>/^G/.test(p)?0:/^(CD|LB|RB|D$|D-|SW|LWB|RWB|WB)/.test(p)?1:/^DM/.test(p)?2:/^AM/.test(p)?4:/M/.test(p)?3:5
+const cote=p=>/-L$/.test(p)?-1:/-R$/.test(p)?1:/^L/.test(p)?-2:/^R/.test(p)?2:0
+function rangs(r){const t=r.roster.filter(x=>x.starter).map(x=>({n:x.athlete.shortName??x.athlete.displayName,j:x.jersey,p:x.position?.abbreviation??''})).sort((x,y)=>prof(x.p)-prof(y.p)),k=String(r.formation??'').split('-').map(Number)
+ let i=1;const l=k.reduce((a,b)=>a+b,0)===10?[t.slice(0,1),...k.map(n=>t.slice(i,i+=n))]:[0,1,2,3,4,5].map(p=>t.filter(x=>prof(x.p)===p)).filter(x=>x.length)
+ return l.map(x=>x.sort((a,b)=>cote(a.p)-cote(b.p)))}
+const joueur=x=>`<div class="j"><b>${esc(x.j)}</b>${esc(x.n)}</div>`,rang=l=>`<div class="rang">${l.map(joueur).join('')}</div>`
+const STATS=[['possessionPct','Possession','%'],['totalShots','Tirs'],['shotsOnTarget','Tirs cadrés'],['wonCorners','Corners'],['foulsCommitted','Fautes'],['offsides','Hors-jeu'],['saves','Arrêts']]
+function evenement(k,m){const t=k.type.type,qui=(k.participants??[]).map(p=>p.athlete?.displayName).filter(Boolean)
+ const x=k.scoringPlay?'⚽ '+(qui[0]??'But')+(/own/.test(t)?' (csc)':/penalty/.test(t)?' (pen.)':''):/yellow/.test(t)&&!/red/.test(t)?'🟨 '+(qui[0]??''):/red/.test(t)?'🟥 '+(qui[0]??''):t==='substitution'?'🔁 '+(qui[0]??'')+(qui[1]?' pour '+qui[1]:''):/penalty/.test(t)?'❌ Penalty manqué '+(qui[0]??''):''
+ if(!x)return'';const d=k.team?.id===m.h.id;return `<div class="ev"><span>${d?esc(x):''}</span><i>${esc(k.clock?.displayValue)}</i><span>${d?'':esc(x)}</span></div>`}
+function fiche(){const[,,lg,id]=location.hash.split('/'),ok=detail?.m.id===id
+ poser('tete',`<div class="l"><button data-retour aria-label="Retour">‹</button><h1 class="g">${esc(LIGUES.find(l=>l[0]===lg)?.[1]??'Match')}</h1>${oeil()}</div>`)
+ if(!ok)return poser('corps',age()||'<p class="vide">Chargement…</p>')
+ const{m,d}=detail,c=cacher(m),cl=e=>`<div>${vignette(e)}<div>${esc(e.n)}</div></div>`,ro=w=>d.rosters?.find(r=>r.homeAway===w),rh=ro('home'),ra=ro('away'),plein=[rh,ra].every(r=>r?.roster?.filter(x=>x.starter).length===11)
+ const ev=c?'':(d.keyEvents??[]).map(k=>evenement(k,m)).join(''),st=w=>Object.fromEntries((d.boxscore?.teams?.find(t=>t.homeAway===w)?.statistics??[]).map(s=>[s.name,s.displayValue])),sh=st('home'),sa=st('away')
+ const ls=c||m.st==='pre'?'':STATS.filter(s=>sh[s[0]]&&sa[s[0]]).map(([k,n,u=''])=>`<div class="ev" style="grid-template-columns:1fr 2fr 1fr"><b>${esc(sh[k])}${u}</b><i>${n}</i><b>${esc(sa[k])}${u}</b></div>`).join('')
+ const banc=r=>'<div>'+r.roster.filter(x=>!x.starter).map(x=>esc((x.jersey??'')+' '+(x.athlete.shortName??x.athlete.displayName))).join('<br>')+'</div>'
+ poser('corps',age()+`<div class="carte"><div class="une">${cl(m.h)}<div>${c?'<button data-voir="'+id+'">Voir le score</button>':m.st==='pre'?'<b>'+f(m.t,{hour:'2-digit',minute:'2-digit'})+'</b>':`<b>${m.h.s} – ${m.a.s}</b>`}<div class="q${!c&&m.st==='in'?' direct':''}">${c?'Résultat caché':m.st==='pre'?m.q||f(m.t,{weekday:'long',day:'numeric',month:'long'}):esc(m.q)}</div></div>${cl(m.a)}</div></div>`
+ +(m.st==='post'&&!c?'':`<p style="text-align:center"><button data-suivre="${id}" aria-pressed="${!!etat.suivis[id]}">${etat.suivis[id]?'★ Suivi, alertes sur ton téléphone':'☆ Suivre ce match'}</button></p>`)
+ +(ev?`<h2>Temps forts</h2><div class="carte">${ev}</div>`:'')
+ +'<h2>Compositions</h2><div class="carte">'+(plein?`<div class="pre">${rangs(rh).map(l=>rang(l.reverse())).join('')}</div><div class="pre ext milieu">${rangs(ra).reverse().map(rang).join('')}</div><div class="deux"><b>${esc(m.h.n)} ${esc(rh.formation)}</b><b>${esc(m.a.n)} ${esc(ra.formation)}</b>${banc(rh)}${banc(ra)}</div>`:`<p class="vide">${m.st==='pre'?'Publiées environ 1 heure avant le match.':'Non disponibles.'}</p>`)+'</div>'
+ +(ls?`<h2>Statistiques</h2><div class="carte">${ls}</div>`:'')+'<p>&nbsp;</p>')}
+// ACTIONS
+function route(force){const[,p,lg,id]=location.hash.split('/');if(p==='match'&&LIGUES.some(l=>l[0]===lg)&&/^\d+$/.test(id)){if(detail?.m.id!==id)scrollTo(0,0);fiche();return chargerFiche(lg,id)}return chargerListe(force===true)}
+const redessiner=()=>location.hash.startsWith('#/match/')?fiche():chargerListe()
+async function agir(a){try{const r=await fetch('api/etat',{method:'POST',body:JSON.stringify(a)});if(!r.ok)throw 0;etat=await r.json()}catch{panne='Réglage non enregistré.'}redessiner()}
+document.onclick=ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset
+ if('cache'in d)agir({cache:!etat.cache});else if(d.voir)agir({voir:d.voir});else if('retour'in d)location.hash='#/';else if('recharger'in d)route(true)
+ else if(d.filtre){filtre=d.filtre;chargerListe()}else if(d.jour){if(filtre==='suivis')filtre='tous';jour=new Date(+jour+d.jour*24*H);chargerListe()}
+ else if(d.suivre){const m=matchs.get(d.suivre);agir(etat.suivis[d.suivre]?{lacher:d.suivre}:{suivre:{id:m.id,lg:m.lg,t:m.t,h:{id:m.h.id,n:m.h.n},a:{id:m.a.id,n:m.a.n}}})}}
+onhashchange=route;document.onvisibilitychange=()=>document.hidden||route()
+setInterval(()=>{if(document.hidden)return;if(location.hash.startsWith('#/match/')){if(detail&&detail.m.st!=='post')route()}else chargerListe()},30e3)
+fetch('api/etat').then(r=>r.json()).then(x=>{etat=x}).catch(()=>{etat.cache=true;panne='Réglages illisibles, résultats cachés.'}).then(route)
+</script></html>
