@@ -30,7 +30,8 @@ const cle=t=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(t
 let etat={cache:false,vus:[],suivis:{}},jour=new Date(),filtre='tous',matchs=new Map(),detail=null,panne='',lu=0,tour=0
 const charge=new Map()
 const lire=async u=>{const r=await fetch(u,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error(r.status);return r.json()}
-const cacher=m=>etat.cache&&m.st!=='pre'&&!etat.vus.includes(m.id)
+const duWidget=id=>location.hash.endsWith('/'+id+'/cache')
+const cacher=m=>(etat.cache||duWidget(m.id))&&m.st!=='pre'&&!etat.vus.includes(m.id)
 const equipe=c=>({id:c.team.id,n:c.team.shortDisplayName??c.team.displayName,l:c.team.logo??c.team.logos?.[0]?.href,s:+c.score||0})
 function match(lg,e,c){const s=c.status??e.status,d=c.competitors.find(x=>x.homeAway==='home'),x=c.competitors.find(y=>y.homeAway==='away'),t=s?.type??{}
  return d&&x&&{id:String(e.id),lg,t:Date.parse(c.date??e.date),st:t.state??'pre',q:/HALFTIME/.test(t.name)?'Mi-temps':/POSTPONED/.test(t.name)?'Reporté':/CANCELED|ABANDONED/.test(t.name)?'Annulé':t.state==='in'?s.displayClock:t.state==='post'?'Fini':'',h:equipe(d),a:equipe(x)}}
@@ -88,7 +89,7 @@ function route(force){const[,p,lg,id]=location.hash.split('/');if(p==='match'&&L
 const redessiner=()=>location.hash.startsWith('#/match/')?fiche():chargerListe()
 async function agir(a){try{const r=await fetch('api/etat',{method:'POST',body:JSON.stringify(a)});if(!r.ok)throw 0;etat=await r.json()}catch{panne='Réglage non enregistré.'}redessiner()}
 document.onclick=ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset
- if('cache'in d)agir({cache:!etat.cache});else if(d.voir)agir({voir:d.voir});else if('retour'in d)location.hash='#/';else if('recharger'in d)route(true)
+ if('cache'in d)agir({cache:!etat.cache});else if(d.voir){history.replaceState(null,'',location.hash.replace(/\/cache$/,''));agir({voir:d.voir})}else if('retour'in d)location.hash='#/';else if('recharger'in d)route(true)
  else if(d.filtre){filtre=d.filtre;chargerListe()}else if(d.jour){if(filtre==='suivis')filtre='tous';jour=new Date(+jour+d.jour*24*H);chargerListe()}
  else if(d.suivre){const m=matchs.get(d.suivre);agir(etat.suivis[d.suivre]?{lacher:d.suivre}:{suivre:{id:m.id,lg:m.lg,t:m.t,h:{id:m.h.id,n:m.h.n},a:{id:m.a.id,n:m.a.n}}})}}
 onhashchange=route;document.onvisibilitychange=()=>document.hidden||route()
